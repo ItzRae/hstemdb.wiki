@@ -8,11 +8,15 @@
 4. Users can also search for resources using identifiers such as title, discipline, format, and audience.
 5. they can search for specific titles like talks, recordings, and transcripts.
 
-Questions: 
+## Questions: 
 1. Is the data populated/edited from the google drive or the website it's self?
 
 
-## 20231109 Meeting
+## 20231027 Meeting
+
+TODO:
+- [ ] [Michelle & Hewan] Implement Method D
+- [ ] [Sherry] Analyse the time distribution for/between each step and explore the cause contributing to the plateau on the convergence time graph. Look at the [ROhAN code](https://github.com/acdmammoths/ROhAN-code/tree/main/experiments/figures)20231109 Meeting
 
 TODO:
 - [ ] 1
