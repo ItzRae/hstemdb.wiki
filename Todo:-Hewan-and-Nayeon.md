@@ -10,14 +10,14 @@
 
 ## Questions: 
 1. Is the data populated/edited from the google drive or the website it's self?
+2. For the 'tags', how do we implement it? we have different files all with specific applications how do have overlapping tags? 
+3. We only want to grant the user permission to view or download files. They will update/create/delete files on the google drive. How do we replicate the changes that are on the google drive in the HSTEM database/application? 
+     Preferably, the user should have permission to perform CURD directly through the HSTEM website.
+4. TBA
+5. 
 
-
-## 20231027 Meeting
+## 20231109 Meeting
 
 TODO:
-- [ ] [Michelle & Hewan] Implement Method D
-- [ ] [Sherry] Analyse the time distribution for/between each step and explore the cause contributing to the plateau on the convergence time graph. Look at the [ROhAN code](https://github.com/acdmammoths/ROhAN-code/tree/main/experiments/figures)20231109 Meeting
-
-TODO:
-- [ ] 1
-- [ ] 2
+- [ ] 
+- [ ] 
