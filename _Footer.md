@@ -1,2 +1,0 @@
-[Verhelst 2008](https://github.com/acdmammoths/fastswap/wiki/Verhelst-2008) Look more in depth at section 3.2 of , starting at corollary 1, to try and understand what this part is actually up to, especially the various definitions and results;
- [Verhelst 2008](https://github.com/acdmammoths/fastswap/wiki/Verhelst-2008) Re-read section 3.3 (starting from proposition 3) and 3.4. We want to understand what's happening in the experiments shown here: why are they showing them, what data is being used, and if an issue is raised about Algo 1, how it is solved.
