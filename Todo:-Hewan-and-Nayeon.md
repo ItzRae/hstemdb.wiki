@@ -8,9 +8,8 @@
 4. Users can also search for resources using identifiers such as title, discipline, format, and audience.
 5. they can search for specific titles like talks, recordings, and transcripts.
 
-***
 Questions: 
-6. Is the data populated/edited from the google drive or the website it's self?
+1. Is the data populated/edited from the google drive or the website it's self?
 
 
 ## 20231109 Meeting
