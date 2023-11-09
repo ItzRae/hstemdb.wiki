@@ -7,3 +7,10 @@
 3. CRUD (create, read, update, delete) operations
 4. Users can also search for resources using identifiers such as title, discipline, format, and audience.
 5. they can search for specific titles like talks, recordings, and transcripts.
+
+
+## 20231109 Meeting
+
+TODO:
+- [ ] 1
+- [ ] 2
